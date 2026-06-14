@@ -1,0 +1,124 @@
+.upload-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--bg);
+}
+
+.page-header {
+  padding: 20px 24px;
+  border-bottom: 0.5px solid var(--border);
+}
+.page-header h2 {
+  font-size: 14px;
+  font-weight: 500;
+}
+.page-header p {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.upload-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 32px;
+}
+
+.drop-zone {
+  width: 100%;
+  max-width: 360px;
+  border: 0.5px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: var(--text-tertiary);
+  transition: background 0.15s;
+}
+.drop-zone input {
+  display: none;
+}
+.drop-zone:hover {
+  background: var(--bg-secondary);
+}
+.drop-zone p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.drop-zone p span {
+  color: var(--text);
+  text-decoration: underline;
+}
+.drop-zone small {
+  font-size: 11px;
+}
+
+.file-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--bg-secondary);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  width: 100%;
+  max-width: 360px;
+  color: var(--text-secondary);
+}
+.file-pill span {
+  flex: 1;
+  font-size: 13px;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.file-pill button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-tertiary);
+  font-size: 12px;
+  padding: 0;
+}
+
+.status-msg {
+  font-size: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  max-width: 360px;
+  width: 100%;
+}
+.status-msg.success {
+  background: #eaf3de;
+  color: #3b6d11;
+}
+.status-msg.error {
+  background: #fcebeb;
+  color: #a32d2d;
+}
+
+.upload-btn {
+  padding: 9px 24px;
+  background: var(--text);
+  color: var(--bg);
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.15s;
+}
+.upload-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
